@@ -40,11 +40,29 @@ def score(dice)
 
   return score if dice == []
 
+  counts = dice.tally
 
+  #compara para cada key, o valor, se for igual a prox, ele incrementa o result baseado no value.
 
+  counts.each do |face, count|
+    if count >= 3
+      triples = count / 3
+      remaining = count % 3
 
+      if face == 1
+        score += triples * 1000
+      end
 
-  
+      count = remaining
+    end
+
+    if face == 1
+      score += count * 100
+      score += count * 50
+    end
+
+    return score
+  end
 end
 
 class AboutScoringProject < Neo::Koan
