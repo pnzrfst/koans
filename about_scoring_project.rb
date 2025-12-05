@@ -8,10 +8,13 @@ require File.expand_path(File.dirname(__FILE__) + '/neo')
 #   [3,3,3,foo] -> 1000points
 # * A set of three ones is 1000 points
 #   
-#   [5,4,5,2,5] -> 500points
+#   [5,4,5,2,5] -> 500points 
 # * A set of three numbers (other than ones) is worth 100 times the
 #   number. (e.g. three fives is 500 points).
 # 
+#
+#[333] ->
+#[3,1,2,3,3]
 #   [1,2,5,6] -> 100points
 # * A one (that is not part of a set of three) is worth 100 points.
 #
@@ -33,7 +36,15 @@ require File.expand_path(File.dirname(__FILE__) + '/neo')
 # Your goal is to write the score method.
 
 def score(dice)
-  # You need to write this method
+  score = 0
+
+  return score if dice == []
+
+
+
+
+
+  
 end
 
 class AboutScoringProject < Neo::Koan
