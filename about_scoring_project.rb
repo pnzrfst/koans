@@ -51,6 +51,10 @@ def score(dice)
 
       if face == 1
         score += triples * 1000
+      elsif face == 5
+        score += triples * 500
+      else
+        score += triples * (face * 100)
       end
 
       count = remaining
@@ -58,11 +62,12 @@ def score(dice)
 
     if face == 1
       score += count * 100
+    elsif face == 5
       score += count * 50
     end
-
-    return score
   end
+
+  return score
 end
 
 class AboutScoringProject < Neo::Koan
